@@ -109831,6 +109831,7 @@
 .tenaciousd.zeeprime.com.br
 .tenant-content.apm.appfolio-analytics.com
 .tendertest.com
+.tenfashions.com
 .tengbt.healthhelper.kr
 .tenhourweek.com
 .tenilstats.turner.com
