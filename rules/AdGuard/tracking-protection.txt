@@ -4527,6 +4527,7 @@
 .alluringbucket.com
 .allvfz.chapellerie-traclet.com
 .allvideometrika.com
+.allycode.com
 .allycoop.com
 .almeidanascimento.anunciojuridico.com.br
 .almhhn.pet-friends.co.kr
@@ -8320,7 +8321,6 @@
 .app.health.bjc.org
 .app.healthcare.53.com
 .app.healthcarebanking.53.com
-.app.heartbeat.chat
 .app.herdzone.com
 .app.here2winlobby.com
 .app.hokiesports.com
@@ -10685,6 +10685,7 @@
 .bidpapers.com
 .bidr.io
 .bidrbu.bett1.at
+.bids.ws
 .bidscube.com
 .bidswitch.net
 .bienvivre.chartwell.com
@@ -11187,6 +11188,7 @@
 .bookbeef.com
 .booking.brianwaldron.net
 .bookings.nybarbershopgardena.com
+.bookroadtest.com
 .books-analytics-events.apple.com
 .books-analytics-events.news.apple-dns.net
 .books.wonderwraps.com
@@ -14280,6 +14282,7 @@
 .co.vaicore.xyz
 .co8386c3.eulerian.io
 .co932.coloradopolitics.com
+.coachingalerts.com
 .coalkitchen.com
 .coalmerchants.com
 .coastersim.com
@@ -32952,6 +32955,7 @@
 .grain.ekvintagewood.com
 .grainmass.com
 .gramcaptain.com
+.grammarbaby.com
 .grandfatherguitar.com
 .grandkingdom.com
 .granlite.com

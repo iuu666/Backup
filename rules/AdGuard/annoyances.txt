@@ -570,6 +570,7 @@
 .privacy-sdk.talent-soft.com
 .privacy.advancelocal.com
 .privacy.condenastdigital.com
+.privacy.edreams.com.tr
 .privacy.ene.si
 .privacy.fcbcookies.cat
 .privacy.selbst.de
