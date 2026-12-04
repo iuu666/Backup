@@ -15,6 +15,7 @@
 .ad.chatpad.jp
 .adsblockkpush.com
 .affilizz.com
+.aibot.gov.gr
 .alertme.news
 .alerts.hungama.com
 .allstat-pp.ru
@@ -886,6 +887,5 @@
 .yisogarom.com
 .yourbestru.site
 .zdorovyak.com
-.ziwelatum.com
 .zorbanmat.com
 .zovihutum.com

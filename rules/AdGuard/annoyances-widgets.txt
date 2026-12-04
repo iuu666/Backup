@@ -3,6 +3,7 @@
 .acobot.ai
 .actionbutton.co
 .affilizz.com
+.aibot.gov.gr
 .antennasync.me
 .apester.com
 .api-pravoved.s3.amazonaws.com
