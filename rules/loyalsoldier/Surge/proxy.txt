@@ -18770,6 +18770,7 @@ zftksc.launches.appsflyersdk.com
 .paywb.com
 .paywb.ru
 .payypal.com
+.payzonaecom.com
 .pbabes.com
 .pbjar1205.pro
 .pbs.org
@@ -24449,6 +24450,7 @@ zftksc.launches.appsflyersdk.com
 .viber.co
 .viber.com
 .viber.me
+.vibes.ai
 .victimsofcommunism.org
 .vid.me
 .vidble.com
@@ -26692,6 +26694,7 @@ zftksc.launches.appsflyersdk.com
 .yb-payment.ru
 .yccdn.ru
 .yclients.com
+.yclients.ru
 .ycombinator.com
 .ydb.tech
 .ydn.com.tw
