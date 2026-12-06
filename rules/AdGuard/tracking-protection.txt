@@ -15638,6 +15638,7 @@
 .countercentral.com
 .countercity.de
 .countercity.net
+.countercommon.com
 .countergeo.com
 .counterland.com
 .counterlevel.de
@@ -17663,6 +17664,7 @@
 .daraz.com
 .darkartsyoga.com
 .darki.sokolovelaw.com
+.darklinear.net
 .darngavel.com
 .darnuid.netflix.com
 .das.deepsnitch.ai
@@ -23409,6 +23411,7 @@
 .dataflow.hk.dk
 .dataflow.mdrncapital.com
 .dataga.diviandtamarijnaruba.com
+.datagrapes.com
 .datagtm.apostou.bet.br
 .datahighway-web.fancode.com
 .datahossistore.hossishop.com
@@ -24923,6 +24926,7 @@
 .dr.raviveplasticsurgery.com
 .dra.dragonwash.ro
 .dragate-in-dc.heytapmobile.com
+.dragcal.com
 .dragon.codemakes.art
 .dragon.ecoshop.ee
 .dragon.sh2.com
