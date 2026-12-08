@@ -462,6 +462,7 @@
 .liveexpert.ru
 .livesupporti.com
 .lmy.de
+.loader.paistry.tech
 .loader.wisepops.com
 .loboclick.com
 .loulouly.net
@@ -696,6 +697,7 @@
 .shomershabes.com
 .shop.kicker.de
 .showtalk.jp
+.sidetalk.ai
 .signup.e2ma.net
 .sm-sp.followfollow.com
 .smart.idmnet.pl

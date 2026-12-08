@@ -141,6 +141,7 @@
 .livechat.oyunfor.com
 .liveexpert.ru
 .livesupporti.com
+.loader.paistry.tech
 .mod.calltouch.ru
 .mylivechat.com
 .netroxsc.ru
@@ -172,6 +173,7 @@
 .shomershabes.co.il
 .shomershabes.com
 .showtalk.jp
+.sidetalk.ai
 .st.yagla.ru
 .static.landbot.io
 .static.leadia.ru
