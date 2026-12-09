@@ -10201,7 +10201,6 @@
 .beacon.gutefrage.net
 .beacon.itmedia.jp
 .beacon.kmi-us.com
-.beacon.logging.zozo.com
 .beacon.lycos.com
 .beacon.nc-net.or.jp
 .beacon.necotracks.jp
@@ -13885,6 +13884,7 @@
 .claritytag.com
 .clarivoy.com
 .classicnotebook.com
+.classify-app-in.allawnos.com
 .claudio.pkfinder.ch
 .claudio.treintastudios.com
 .clavecin.taokids.be
@@ -24888,6 +24888,7 @@
 .dm.costarrosaclub.com
 .dm.danessamyricksbeauty.eu
 .dm.pstatp.com
+.dm.slim01.jp
 .dm.smasfleet.jp
 .dm.smfl.jp
 .dm.syntelli.com
@@ -30085,6 +30086,7 @@
 .fishersfinds.com
 .fishhoo.com
 .fishing.bucketbro.com.au
+.fishingheart.com
 .fishingrodsgalore.com
 .fishspies.com
 .fit.bedrijfsfitnessnederland.nl
@@ -40593,11 +40595,13 @@
 .hostmaster.undiaenlausj.com
 .hot-count.com
 .hotel-marketing.hrs.com
+.hotelcloset.com
 .hotjar.com
 .hotjar.io
 .hotlog.ru
 .hotpotato.karmawellnesskitchen.com
 .hotrank.com.tw
+.houseahoy.com
 .housewheels.com
 .houston.advgo.net
 .hoverfly.cdengine.co.uk
@@ -41379,6 +41383,7 @@
 .igtgh.rejuvia.co
 .igtuh.nosignalloss.com
 .iguana.delbaoliveira.com
+.iguanaowners.com
 .iguazu.doordash.com
 .igvjd.cousinssubs.com
 .igxqyi.iese.edu
@@ -46241,6 +46246,7 @@
 .landingtelecentro.mkt.telecentro.com.ar
 .landkarts.com
 .landlordspy.com
+.landsizes.com
 .landsnail.brownfield.dev
 .landsnail.garasjeport1.no
 .landsnail.motin.eu
@@ -54364,6 +54370,7 @@
 .logging.h3z.jp
 .logging.prefixbox.com
 .logging.pw.adn.cloud
+.logging.zozo.com
 .loggly.cheatsheet.com
 .loggw-ex.alipay.com
 .loggw-exsdk.alipay.com
@@ -65916,6 +65923,7 @@
 .obsidiangems.com
 .obtfhl.bellemaison.jp
 .obtqre.contactlensking.com
+.obus-conf-in.heytapmobile.com
 .obus-in.dc.heytapmobile.com
 .obutl.4patriots.com
 .obvio.vetanatomia.com.br
@@ -106811,6 +106819,7 @@
 .stats.ekomenyong.com
 .stats.elcrucerista.es
 .stats.elementary.io
+.stats.eliasruiz.com
 .stats.eliteclng.com
 .stats.eliveshop.de
 .stats.elixir-lang.org
@@ -110170,6 +110179,7 @@
 .t.freestore.ai
 .t.friars.com
 .t.frtyi.com
+.t.fullres.net
 .t.futuregolf.com
 .t.futuregolf.com.au
 .t.fuzeon.com
