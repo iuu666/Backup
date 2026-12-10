@@ -1,22 +1,22 @@
 # AdGuard 规则
 
-> 最后更新：2026-12-09 19:54:27
+> 最后更新：2026-12-10 22:48:04
 
 ## 规则列表
 
 | 文件名 | 作用 | 7天前 | 昨天 | 今天 | 趋势 |
 |--------|------|-------|------|------|------|
-| base-filter | 基础广告过滤 | 56,803 | 58,675 | 59,063 | 📈 +0.7% |
-| tracking-protection | 隐私追踪保护 | 126,188 | 127,120 | 127,130 | 📈 +0.0% |
-| chinese-filter | 中文网站广告过滤 | 6,096 | 6,115 | 6,125 | 📈 +0.2% |
-| social-media | 社交媒体组件屏蔽 | 49 | 49 | 49 | ➡️ 持平 |
-| dns-filter | DNS 层广告拦截 | 198,566 | 201,080 | 201,498 | 📈 +0.2% |
-| annoyances | 烦人元素合集（包含以下子项） | 891 | 893 | 893 | ➡️ 持平 |
-| annoyances-cookie-notices | &nbsp;&nbsp;&nbsp;├─ Cookie 通知屏蔽 | 194 | 194 | 194 | ➡️ 持平 |
-| annoyances-popups | &nbsp;&nbsp;&nbsp;├─ 弹窗屏蔽 | 423 | 422 | 422 | ➡️ 持平 |
-| annoyances-mobile-app-banners | &nbsp;&nbsp;&nbsp;├─ 移动端横幅屏蔽 | 3 | 3 | 3 | ➡️ 持平 |
-| annoyances-widgets | &nbsp;&nbsp;&nbsp;├─ 网页挂件屏蔽 | 259 | 262 | 262 | ➡️ 持平 |
-| annoyances-other | &nbsp;&nbsp;&nbsp;└─ 其他烦人元素 | 16 | 16 | 16 | ➡️ 持平 |
+| base-filter | 基础广告过滤 | - | 59,063 | 59,477 | 📈 +0.7% |
+| tracking-protection | 隐私追踪保护 | - | 127,130 | 127,138 | 📈 +0.0% |
+| chinese-filter | 中文网站广告过滤 | - | 6,125 | 6,130 | 📈 +0.1% |
+| social-media | 社交媒体组件屏蔽 | - | 49 | 49 | ➡️ 持平 |
+| dns-filter | DNS 层广告拦截 | - | 201,498 | 201,916 | 📈 +0.2% |
+| annoyances | 烦人元素合集（包含以下子项） | - | 893 | 893 | ➡️ 持平 |
+| annoyances-cookie-notices | &nbsp;&nbsp;&nbsp;├─ Cookie 通知屏蔽 | - | 194 | 194 | ➡️ 持平 |
+| annoyances-popups | &nbsp;&nbsp;&nbsp;├─ 弹窗屏蔽 | - | 422 | 422 | ➡️ 持平 |
+| annoyances-mobile-app-banners | &nbsp;&nbsp;&nbsp;├─ 移动端横幅屏蔽 | - | 3 | 3 | ➡️ 持平 |
+| annoyances-widgets | &nbsp;&nbsp;&nbsp;├─ 网页挂件屏蔽 | - | 262 | 262 | ➡️ 持平 |
+| annoyances-other | &nbsp;&nbsp;&nbsp;└─ 其他烦人元素 | - | 16 | 16 | ➡️ 持平 |
 
 ## Surge 使用说明
 
