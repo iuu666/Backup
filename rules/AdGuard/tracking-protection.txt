@@ -25189,6 +25189,7 @@
 .dragonfly.jala-one.com
 .dragontamer.net
 .drainpaste.com
+.dramajib.com
 .dramaticdirection.com
 .drcnmb.liveoficial.com.br
 .dre.dreamkue.com
@@ -28647,6 +28648,7 @@
 .events.donerstopbeeston.co.uk
 .events.dot-st.com
 .events.drogariaveracruz.com.br
+.events.easyterra.com
 .events.edaville.com
 .events.elliemae.com
 .events.eminded.de
@@ -29040,6 +29042,7 @@
 .experiences.cibc.com
 .experiences.simplii.com
 .experiment.pixverse.ai
+.expertfang.com
 .experts.cutter.com
 .explore-dev.agilent.com
 .explore-ft.agilent.com
@@ -67712,6 +67715,7 @@
 .papaya.kleokolor.com
 .papel.ingral.com.br
 .papemz.rcwilley.com
+.paperjig.com
 .papi.look.360.cn
 .papia.zaifaonlineshop.infy.uk
 .pappagallu.onefootball.com
@@ -68829,6 +68833,7 @@
 .pingback.giphy.com
 .pingback.sogou.com
 .pingdom.net
+.pingiris.com
 .pingma.qq.com
 .pingmeter.com
 .pingomatic.com
@@ -68858,6 +68863,7 @@
 .pipedream.wistia.com
 .pipeline.rd.nl
 .pipeline.sangemeel.shop
+.pipeopal.com
 .pippio.com
 .pipsgain.com
 .pipujp.titaneyeplus.com
@@ -69362,6 +69368,7 @@
 .playerscache.com
 .playfulriver.com
 .playwarren.com
+.plazabots.com
 .plbcsd.vidaxl.se
 .plbusiness.samsung.com
 .plccnq.curadellascarpa.it
@@ -69382,6 +69389,7 @@
 .plnhn.littlemindsatwork.in
 .plnmf.lovebyemi.com
 .plo.pearlinsurance.com
+.plotbest.com
 .plotparent.com
 .plotrabbit.com
 .plotzn.apmex.com
@@ -70119,6 +70127,7 @@
 .prod.csr21.net.jumia.com.gh
 .prod.eulerian.io
 .prod.event.mwm-asset-manager.mwmwebapis.com
+.prod.events.mwm-publishing-platform.mwmwebapis.com
 .prod.fennec.atp.fox
 .prod.lon3-prexcass-a8.net.mydays.de
 .prod.nitrosniffer.ottogroup.io
@@ -106722,6 +106731,7 @@
 .stats.crosshair.dev
 .stats.cruisingpower.com
 .stats.crunchtime.fun
+.stats.crustat.com
 .stats.crypdit.com
 .stats.cuddlers.co.za
 .stats.curd.io
