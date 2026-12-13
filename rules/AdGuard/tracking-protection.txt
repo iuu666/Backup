@@ -30447,6 +30447,7 @@
 .footprintdns.com
 .footprintlive.com
 .footwear.ubmfashion.com
+.fopkit.com
 .for-enum22.stape.dev
 .forbes.realclearpolitics.com
 .forcapi.naturesnestgoa.com
@@ -69521,6 +69522,7 @@
 .podcast.e.adobe.com
 .podname.com
 .podph.mielleorganics.com
+.podstudioapp.com
 .poefd.bigbarker.com
 .poemprompt.com
 .poeqcj.stacyadams.com
@@ -70584,6 +70586,7 @@
 .pumpedpurpose.com
 .pumpkin.abine.com
 .pumpkin.bellaandduke.com
+.punabuse.com
 .puncherr.com
 .punk.strangereaction.com
 .puntosadoc.comunicaciones.puntosadoc.com
@@ -71349,6 +71352,7 @@
 .quality.sonapro.de
 .quant.jp
 .quantcount.com
+.quantifygolf.com
 .quantum.newlindisability.com
 .quantumdex.io
 .quantumlagoon.com
@@ -71819,6 +71823,7 @@
 .readingguilt.com
 .readnotify.com
 .readourminds.com
+.readthisweb.com
 .ready.capitalbankgroup.com
 .ready.curriculumassociates.com
 .readymoon.com
@@ -74817,6 +74822,7 @@
 .sailfish.youracademycommunity.com
 .sailthru.com
 .saimon.nordesignsolution.com
+.saintlytones.com
 .sajari.com
 .sajeb.ownabode.com
 .sajma.sokolovelaw.com
