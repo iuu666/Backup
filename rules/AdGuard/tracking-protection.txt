@@ -4092,6 +4092,7 @@
 .aghtag.tech
 .agi-static.indiatimes.com
 .agileformer.com
+.agilesrv.com
 .agility.cartoonnetwork.com
 .agility.cnn.com
 .agility.cnvrm.com
@@ -25831,6 +25832,7 @@
 .downloads.coface.com
 .downloads.mcgladrey.com
 .downpayment.fernsby.com
+.dp-collect.elementagames.com
 .dp.casa.it
 .dp.idealista-assicurazioni.it
 .dp.idealista.com
@@ -29713,6 +29715,7 @@
 .evt.ilovepdf.com
 .evt.mrandmrssmith.com
 .evt.mxplay.com
+.evt.red-conversion.com
 .evtai.coegawear.com
 .evthz.maisonmiru.com
 .evts.ecocart.io
@@ -47786,6 +47789,7 @@
 .link.wealthoftrade.com
 .linkconnector.com
 .linkedin.ben.org.uk
+.linkmil.com
 .linkpulse.com
 .links.asbury.org
 .links.banking.scottishwidows.co.uk
@@ -55103,6 +55107,7 @@
 .log.dzen.ru
 .log.easy39.com
 .log.ecgh.dk
+.log.elementagames.com
 .log.enuri.com
 .log.espn.com
 .log.estand.jp
@@ -65062,6 +65067,7 @@
 .mindhs.mindwell.health
 .mindmeister.kiuvix.com
 .mindtake.com
+.minedcoins.com
 .mineinvoice.com
 .minerva.devices.a2z.com
 .minerva.healthcentral.com
@@ -66144,6 +66150,7 @@
 .mukbom.paperlanternstore.com
 .mule.caddyserver.com
 .mule.pricelessai.com
+.muleoutlaw.com
 .mum.alibabachengdun.com
 .munchkin.marketo.net
 .mundanenail.com
@@ -74347,6 +74354,7 @@
 .realizerecess.com
 .realtime-logger.production-public.tubi.io
 .realtime-profiling.datarize.ai
+.realtime-signalr.roblox.com
 .realtimeanalytics.yext.com
 .realtimely.io
 .realtors.eq.delwebb.com
@@ -74632,6 +74640,7 @@
 .remixbistro.com
 .remixslot.com
 .remnkv.doda.jp
+.remoterange.com
 .remzba.maninstore.co.kr
 .renata.bodydanceprogress.com
 .rent.mgrc.com
@@ -127971,6 +127980,7 @@
 .wemqip.misli.com
 .wemztu.cuirs-guignard.com
 .weneor.europcar.co.nz
+.wentasunder.com
 .wepany.tripbeat.com
 .wer.beauty-hall.gr
 .wer.beautyhall.gr
