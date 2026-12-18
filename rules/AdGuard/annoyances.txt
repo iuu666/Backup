@@ -105,7 +105,6 @@
 .cbot.ai
 .cc.silktide.com
 .ccdn.mobildev.in
-.ccm.hamburg-magazin.de
 .ccm.netzfokus.de
 .ccm.takuma.de
 .ccm19.de
