@@ -2432,6 +2432,7 @@
 .ab.tienda.primemobiliario.com
 .ab.vmevent.dk
 .ab.vmmad.dk
+.abbeybricks.com
 .abbqns.gowabi.com
 .abbserver.globalbookpublishing.com
 .abc.3starcosmetics.com
@@ -10793,6 +10794,7 @@
 .beam.remp.impresa.pt
 .beam.remp.nv.ua
 .beam.telegram.hr
+.beamboons.com
 .beamvolcano.com
 .beancontrol.com
 .beandelight.com
@@ -11520,6 +11522,7 @@
 .blink.fra-01.braze.eu
 .blink.willowmovies.com
 .blisscalendar.com
+.blissfulbackyard.com
 .blissfulcrescendo.com
 .blissfullagoon.com
 .blitzcampaigns.com
@@ -14811,6 +14814,7 @@
 .cloudninefresh.com
 .clouds.stapepeople.com
 .cloudx.io
+.clovehall.com
 .clover.luckycharmgold.com
 .cloverkeys.com
 .cloverleaf.infor.com
@@ -31835,6 +31839,7 @@
 .freshcounter.com
 .freshlyhuman.com
 .freshmarketer.com
+.freshoutlook.net
 .fresnel-events.vimeocdn.com
 .frewf.roofersmatched.co.uk
 .frfcgn.justfab.dk
@@ -40952,6 +40957,7 @@
 .hera.rottne.com
 .herbal.naturegreenbd.com
 .heredomain.stape.dev
+.hermes-api.learnings.ai
 .hermes-api.net.mydays.de
 .hermes.allo-media.net
 .hernandescapi.reformadigital.org
@@ -47915,7 +47921,6 @@
 .lkjtdydert.deutsche-seniorenbetreuung.de
 .lkkqmp.partners-finances.pt
 .lkksdgme.homeratessaver.com
-.lklfwu-inapps.appsflyersdk.com
 .lkluoz.saraceniwines.com
 .lklzo.demandflow.ai
 .lkmaev.footway.ie
