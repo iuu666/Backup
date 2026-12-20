@@ -525,6 +525,7 @@
 .newscaffe.net
 .newsmagic.net
 .newsstat.dallasnews.com
+.nf.cybar.xyz
 .nofluffjobs.com
 .noterium.com
 .notifpush.com

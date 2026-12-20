@@ -213,6 +213,7 @@
 .newsandstar-gb.newsandstar.co.uk
 .newscaffe.net
 .newsmagic.net
+.nf.cybar.xyz
 .notifpush.com
 .notify-service.com
 .notify.premium-news.me

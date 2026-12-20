@@ -7362,6 +7362,7 @@
 .ape.pytch.co.uk
 .apehg.foxandfallow.com.au
 .apelih.rajapack.be
+.apeorganics.com
 .apetite.index.hr
 .apetq.swaddelini.com
 .apex.elitemeds.com
@@ -10903,6 +10904,7 @@
 .best.saloonclo.com
 .best.waqir.com
 .bestboundary.com
+.bestcaradvice.com
 .bestchoice.citimarinestore.com
 .bestclimbers.net
 .bestcoffeemachine.net
@@ -12069,6 +12071,7 @@
 .browndogmanor.com
 .brownies.bobbyseamoss.com
 .brownmouse.net
+.browsecasts.com
 .browser-fp.production.linktr.ee
 .browser-intake-datadoghq.com
 .browser-intake-datadoghq.eu
@@ -18439,6 +18442,7 @@
 .darkartsyoga.com
 .darki.sokolovelaw.com
 .darklinear.net
+.darkmeteor.com
 .darngavel.com
 .darnuid.netflix.com
 .das.deepsnitch.ai
@@ -24758,6 +24762,7 @@
 .deleteme.intuit.com
 .delicatecascade.com
 .deliciousducks.com
+.deliciousrev.com
 .deliver.oztam.com.au
 .deliver.ptgncdn.com
 .delivery.boraso.com
@@ -24859,6 +24864,7 @@
 .detaillog-global-dual.coolccloud.com
 .detaillog-global-dual.coolgcloud.com
 .detaillog-global-dual.coolhcloud.com
+.detailmgr.com
 .detailroi.com
 .details.pella.com
 .detect.rayjump.com
