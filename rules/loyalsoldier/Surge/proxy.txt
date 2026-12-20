@@ -4637,6 +4637,7 @@ zftksc.launches.appsflyersdk.com
 .boldgrid.com
 .bolehvpn.net
 .bollywoodlife.com
+.bolt.new
 .boltdns.net
 .bondagecomixxx.net
 .bondagesex-xxx.com
@@ -10824,6 +10825,8 @@ zftksc.launches.appsflyersdk.com
 .gopivotal.com
 .gopivotal.net
 .goporngate.com
+.goq.co.jp
+.goqsystem.com
 .goragay.com
 .gordonmoore.com
 .goreforum.com
@@ -14606,6 +14609,9 @@ zftksc.launches.appsflyersdk.com
 .lostbetsgames.com
 .lotcrap.com
 .louisvuitton.com
+.lovable.app
+.lovable.dev
+.lovableproject.com
 .lovart.ai
 .love-sextoys.co.uk
 .love4porn.com
@@ -20850,6 +20856,7 @@ zftksc.launches.appsflyersdk.com
 .sh-xuxingda.com
 .sh83.xyz
 .shadbase.com
+.shadcn.com
 .shadeyouvpn.com
 .shadowcomplex.com
 .shadowlaunch.com
@@ -23240,6 +23247,7 @@ zftksc.launches.appsflyersdk.com
 .turbogvideos.com
 .turbohide.com
 .turbopages.org
+.turborepo.dev
 .turborepo.org
 .turbotax.com
 .turkeyblocks.org
@@ -23703,6 +23711,9 @@ zftksc.launches.appsflyersdk.com
 .v.gd
 .v.ps
 .v.recipes
+.v0.app
+.v0.com
+.v0.dev
 .v2.help
 .v2.hysteria.network
 .v2ex.co
@@ -23876,7 +23887,9 @@ zftksc.launches.appsflyersdk.com
 .vepornhd.club
 .veporno.net
 .vercel-dns.com
+.vercel-insights.com
 .vercel-status.com
+.vercel-storage.com
 .vercel.app
 .vercel.blog
 .vercel.com
