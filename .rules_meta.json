@@ -2,10 +2,6 @@
   "chinese-filter.txt": {
     "history": [
       {
-        "date": "2026-11-21",
-        "count": 6288
-      },
-      {
         "date": "2026-11-22",
         "count": 5987
       },
@@ -116,16 +112,16 @@
       {
         "date": "2026-12-20",
         "count": 6217
+      },
+      {
+        "date": "2026-12-21",
+        "count": 6228
       }
     ],
-    "latest": 6217
+    "latest": 6228
   },
   "tracking-protection.txt": {
     "history": [
-      {
-        "date": "2026-11-21",
-        "count": 120502
-      },
       {
         "date": "2026-11-22",
         "count": 120511
@@ -237,16 +233,16 @@
       {
         "date": "2026-12-20",
         "count": 131191
+      },
+      {
+        "date": "2026-12-21",
+        "count": 131197
       }
     ],
-    "latest": 131191
+    "latest": 131197
   },
   "base-filter.txt": {
     "history": [
-      {
-        "date": "2026-11-21",
-        "count": 55195
-      },
       {
         "date": "2026-11-22",
         "count": 55543
@@ -358,16 +354,16 @@
       {
         "date": "2026-12-20",
         "count": 60232
+      },
+      {
+        "date": "2026-12-21",
+        "count": 60590
       }
     ],
-    "latest": 60232
+    "latest": 60590
   },
   "annoyances-cookie-notices.txt": {
     "history": [
-      {
-        "date": "2026-11-21",
-        "count": 193
-      },
       {
         "date": "2026-11-22",
         "count": 193
@@ -479,16 +475,16 @@
       {
         "date": "2026-12-20",
         "count": 195
+      },
+      {
+        "date": "2026-12-21",
+        "count": 195
       }
     ],
     "latest": 195
   },
   "annoyances.txt": {
     "history": [
-      {
-        "date": "2026-11-21",
-        "count": 888
-      },
       {
         "date": "2026-11-22",
         "count": 888
@@ -600,16 +596,16 @@
       {
         "date": "2026-12-20",
         "count": 895
+      },
+      {
+        "date": "2026-12-21",
+        "count": 895
       }
     ],
     "latest": 895
   },
   "annoyances-mobile-app-banners.txt": {
     "history": [
-      {
-        "date": "2026-11-21",
-        "count": 3
-      },
       {
         "date": "2026-11-22",
         "count": 3
@@ -720,6 +716,10 @@
       },
       {
         "date": "2026-12-20",
+        "count": 3
+      },
+      {
+        "date": "2026-12-21",
         "count": 3
       }
     ],
@@ -728,10 +728,6 @@
   "annoyances-popups.txt": {
     "history": [
       {
-        "date": "2026-11-21",
-        "count": 422
-      },
-      {
         "date": "2026-11-22",
         "count": 422
       },
@@ -841,6 +837,10 @@
       },
       {
         "date": "2026-12-20",
+        "count": 423
+      },
+      {
+        "date": "2026-12-21",
         "count": 423
       }
     ],
@@ -849,10 +849,6 @@
   "annoyances-other.txt": {
     "history": [
       {
-        "date": "2026-11-21",
-        "count": 16
-      },
-      {
         "date": "2026-11-22",
         "count": 16
       },
@@ -962,6 +958,10 @@
       },
       {
         "date": "2026-12-20",
+        "count": 16
+      },
+      {
+        "date": "2026-12-21",
         "count": 16
       }
     ],
@@ -970,10 +970,6 @@
   "social-media.txt": {
     "history": [
       {
-        "date": "2026-11-21",
-        "count": 49
-      },
-      {
         "date": "2026-11-22",
         "count": 49
       },
@@ -1083,6 +1079,10 @@
       },
       {
         "date": "2026-12-20",
+        "count": 49
+      },
+      {
+        "date": "2026-12-21",
         "count": 49
       }
     ],
@@ -1091,10 +1091,6 @@
   "annoyances-widgets.txt": {
     "history": [
       {
-        "date": "2026-11-21",
-        "count": 258
-      },
-      {
         "date": "2026-11-22",
         "count": 258
       },
@@ -1205,16 +1201,16 @@
       {
         "date": "2026-12-20",
         "count": 262
+      },
+      {
+        "date": "2026-12-21",
+        "count": 262
       }
     ],
     "latest": 262
   },
   "dns-filter.txt": {
     "history": [
-      {
-        "date": "2026-11-21",
-        "count": 191249
-      },
       {
         "date": "2026-11-22",
         "count": 191302
@@ -1326,8 +1322,12 @@
       {
         "date": "2026-12-20",
         "count": 206856
+      },
+      {
+        "date": "2026-12-21",
+        "count": 207206
       }
     ],
-    "latest": 206856
+    "latest": 207206
   }
 }
