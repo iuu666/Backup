@@ -1,18 +1,18 @@
 # AdGuard 规则
 
-> 最后更新：2026-12-21 14:08:18
+> 最后更新：2026-12-22 14:59:00
 
 ## 规则列表
 
 | 文件名 | 作用 | 7天前 | 昨天 | 今天 | 趋势 |
 |--------|------|-------|------|------|------|
-| base-filter | 基础广告过滤 | 58,264 | 60,232 | 60,590 | 📈 +0.6% |
-| tracking-protection | 隐私追踪保护 | 130,805 | 131,191 | 131,197 | 📈 +0.0% |
-| chinese-filter | 中文网站广告过滤 | 6,161 | 6,217 | 6,228 | 📈 +0.2% |
+| base-filter | 基础广告过滤 | 58,721 | 60,590 | 60,976 | 📈 +0.6% |
+| tracking-protection | 隐私追踪保护 | 131,163 | 131,197 | 131,213 | 📈 +0.0% |
+| chinese-filter | 中文网站广告过滤 | 6,168 | 6,228 | 6,237 | 📈 +0.1% |
 | social-media | 社交媒体组件屏蔽 | 49 | 49 | 49 | ➡️ 持平 |
-| dns-filter | DNS 层广告拦截 | 204,400 | 206,856 | 207,206 | 📈 +0.2% |
-| annoyances | 烦人元素合集（包含以下子项） | 894 | 895 | 895 | ➡️ 持平 |
-| annoyances-cookie-notices | &nbsp;&nbsp;&nbsp;├─ Cookie 通知屏蔽 | 195 | 195 | 195 | ➡️ 持平 |
+| dns-filter | DNS 层广告拦截 | 205,244 | 207,206 | 207,621 | 📈 +0.2% |
+| annoyances | 烦人元素合集（包含以下子项） | 895 | 895 | 895 | ➡️ 持平 |
+| annoyances-cookie-notices | &nbsp;&nbsp;&nbsp;├─ Cookie 通知屏蔽 | 196 | 195 | 195 | ➡️ 持平 |
 | annoyances-popups | &nbsp;&nbsp;&nbsp;├─ 弹窗屏蔽 | 422 | 423 | 423 | ➡️ 持平 |
 | annoyances-mobile-app-banners | &nbsp;&nbsp;&nbsp;├─ 移动端横幅屏蔽 | 3 | 3 | 3 | ➡️ 持平 |
 | annoyances-widgets | &nbsp;&nbsp;&nbsp;├─ 网页挂件屏蔽 | 262 | 262 | 262 | ➡️ 持平 |

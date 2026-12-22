@@ -10530,6 +10530,7 @@
 .bannerave.com
 .banopz.superkancl.cz
 .banstat.nadavi.net
+.banyanweb.com
 .baptisttop1000.com
 .barbarousbase.com
 .barbatm.barbanegocios.com.br
@@ -11575,6 +11576,7 @@
 .blok.link
 .bloom.dainely.com
 .bloomsend.com
+.bloomsfair.com
 .blrag.georgiemane.com
 .blrhel.veronicabeard.com
 .bls.aarongolub.com
@@ -11798,6 +11800,7 @@
 .boelsl.lastijerasmagicas.com
 .boewzj.meiji-jisho.com
 .bogcig.blockofgear.com
+.bogusreality.com
 .bohee.med-gesund.de
 .boil.toshibavarmepumper.no
 .boiledegglabs.com
@@ -11860,6 +11863,7 @@
 .boost.govertical.ch
 .boost.klientboost.com
 .boostbehavior.com
+.boosterfunnel.com
 .boqjm.wyndhamhotels.com
 .boqufs.2nn.jp
 .borckt.abarth.it
@@ -13603,6 +13607,7 @@
 .cattlecommittee.com
 .cauldronfest.com
 .causecherry.com
+.causeguru.com
 .cautiouscherries.com
 .cautiouscrate.com
 .cautiouscredit.com
@@ -15427,6 +15432,7 @@
 .collector.power.dk
 .collector.power.fi
 .collector.prod.expedia.com
+.collector.pulse-internal-pre.schibsted.io
 .collector.quizzop.com
 .collector.reelevant.com
 .collector.retailcrm.pro
@@ -15570,6 +15576,7 @@
 .community.fusesource.com
 .community.onofficeom.com
 .community.rottne.com
+.commzen.com
 .company-target.com
 .comparereaction.com
 .compass.createinspireteach.com
@@ -24532,6 +24539,7 @@
 .dc.reiseversicherung.de
 .dc.repsol.com
 .dc.repsol.es
+.dc.schibsted.io
 .dc.stenaline.co.uk
 .dc.stenaline.com
 .dc.stenaline.cz
@@ -25476,6 +25484,7 @@
 .discovery.newspic.kr
 .discreetfield.com
 .discreetquarter.com
+.discusfishinfo.com
 .dismas.novusordowatch.org
 .disney.net.mydays.de
 .dispatcher.upmc.uc.cn
@@ -26751,6 +26760,7 @@
 .e.gettyimages.nl
 .e.gettyimages.pt
 .e.heimat.style
+.e.higgsfield.ai
 .e.homeenergyatlas.com
 .e.houses-for-sale.co.il
 .e.incomestories.org
@@ -27621,6 +27631,7 @@
 .education.greatbatch.com
 .education.leads360.com
 .education.velocify.com
+.educationbyte.com
 .educationcar.com
 .eduynp.fcl-hid.com
 .edvaor.estro.ua
@@ -29826,6 +29837,7 @@
 .exhibit.ubmamevents.com
 .exhibition.edm.globalsources.com
 .exhibitsneeze.com
+.existholistic.com
 .exitbee.com
 .exitblocked.com
 .exitmonitor.com
@@ -30695,6 +30707,7 @@
 .finance.siemens-info.com
 .finance.stockwire.de
 .financefear.com
+.financepunch.com
 .financialeducation-info.uchicago.edu
 .financialservices.nada.org
 .financialservices.teranet.ca
@@ -30969,6 +30982,7 @@
 .five.zesminakter.com
 .five.zunezbd.com
 .fivebigbooms.cashed.gg
+.fivebits.net
 .fiveplusthree.com
 .fivesidedsquare.com
 .fivlr.goodsolutions.tech
@@ -32330,6 +32344,7 @@
 .g.zecplus.de
 .g10498469755.co
 .g1be.swisslife-direct.fr
+.g4blin.ru
 .g5hvff5.chatwerk.de
 .g650.delcotimes.com
 .g986.themorningsun.com
@@ -75290,6 +75305,7 @@
 .rmcje.remedymeds.com
 .rmdvca.belvilla.de
 .rmdwf.franciskurkdjian.com
+.rmetrics.ru
 .rmfah.guudies.co
 .rmffg.tadibrothers.com
 .rmguf.joesjeans.com
