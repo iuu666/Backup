@@ -613,6 +613,7 @@
 .push.ueep.com
 .push.webandname.com
 .push.world
+.push.yayim.org
 .push4site.com
 .pushadvert.bid
 .pushalert.co
