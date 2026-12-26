@@ -207,6 +207,7 @@
 .webchat.bebot.io
 .webchat.birdeye.com
 .webchat.cmcplanet.com
+.webchat.conv.rs
 .webim.ru
 .whatya.solairo-api.com
 .whisbi.com
