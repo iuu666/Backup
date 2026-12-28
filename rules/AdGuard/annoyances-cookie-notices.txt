@@ -76,6 +76,7 @@
 .consent.scm-verlagsgruppe.de
 .consent.studio
 .consent.t-mobile.cz
+.consent.truecookieconsent.com
 .consent.trustarc.com
 .consent.truste.com
 .consent.wko.at
