@@ -7435,6 +7435,7 @@
 .apex.elitemeds.com
 .apex.thesmiledesigners.co.uk
 .apexstats.com
+.apextheme.com
 .apextwo.com
 .aphgug.jdsports.com.sg
 .aphid.nihilnegativum.com
@@ -12043,6 +12044,7 @@
 .boringpirate.com
 .bosrs.avenue.com
 .boss-www.com
+.botanicalray.com
 .botfaqtor.ru
 .botradar.tech
 .botscanner.com
@@ -12196,6 +12198,7 @@
 .brew.wacaco.com
 .brewing.drinknewbrew.com
 .brewthing.com
+.brewtropic.com
 .brgrwd.dansko.com
 .brhwsg.makingnew.co.kr
 .brhxtc.dxl.com
@@ -16641,6 +16644,7 @@
 .course.course.bebshapath.com
 .course.prothomschool.com
 .course.taasitacademy.com
+.coursecolors.com
 .courses.londonfs.com
 .couve.oiaki.com
 .covatic.io
@@ -26122,6 +26126,7 @@
 .dm.danessamyricksbeauty.eu
 .dm.pstatp.com
 .dm.slim01.jp
+.dm.slim02.jp
 .dm.smasfleet.jp
 .dm.smfl.jp
 .dm.syntelli.com
@@ -31940,7 +31945,6 @@
 .formula.caravanbd.com
 .formulaire.lecnfpt.fr
 .fortbeach.com
-.forter.com
 .forthsocial.com
 .fortnitechat.site
 .fortunatemark.com
@@ -31971,6 +31975,7 @@
 .fox.4fox.pl
 .fox.visionaudiovisual.com
 .foxlagoon.com
+.foxstacks.net
 .foxtinfo.foxt.com
 .foysal.desishad.com
 .fp-it.fengkongcloud.com
@@ -32429,6 +32434,7 @@
 .frog.yuanfudao.com
 .frogator.com
 .fromhttptohttps.atea.fi
+.fromscratchmag.com
 .front.optimonk.com
 .frontend-logger.flippback.com
 .frontier.capcutw.us
@@ -32573,6 +32579,7 @@
 .fun.financeadvisors.com
 .fun.relationshipone.com
 .fun.tinnedfishclub.com
+.funbabyshower.com
 .functionalcrown.com
 .functionalfeather.com
 .functions.raabkarcher.de
@@ -33776,6 +33783,7 @@
 .gkxkvp.tumi.co.jp
 .gl-product-analytics.com
 .gl.jimahegn.dk
+.gladiatordab.com
 .gladysway.com
 .glamhawk.com
 .glamipixel.com
@@ -41302,6 +41310,7 @@
 .hauzdj.quellogiusto.it
 .haval.admc-me.com
 .haveamint.com
+.haverooms.com
 .havjz.accessorize.com
 .hawk.makroskop.eu
 .haxddr.crocieraonline.com
@@ -45017,6 +45026,7 @@
 .installtracker.unityads.unity3d.com
 .instana.io
 .instapagemetrics.com
+.instassociate.com
 .instore.biz
 .insulatech.com
 .insurance.alliant.com
@@ -46849,6 +46859,7 @@
 .keyade.ooreka.fr
 .keyade.uniqlo.com
 .keycloak.rottne.com
+.keyclubs.com
 .keydbc.fabgetaways.com
 .keymetric.net
 .keymono.net
@@ -76957,6 +76968,7 @@
 .rup5.destinia.ru
 .ruqztnua.datthu.vn
 .ruralrobin.com
+.rushkit.net
 .ruspu.getmyblend.com
 .rusticfrench.com
 .rusticprice.com
@@ -79695,6 +79707,7 @@
 .sedweba.carglass.fr
 .see.dinhda-karsterlyrock.com
 .see.wasteorshare.com
+.seecoderun.com
 .seedscissors.com
 .seedtag.com
 .seedv.juiceplus.com
@@ -88322,6 +88335,7 @@
 .smartctr.com
 .smarterhq.io
 .smarterremarketer.net
+.smartlifecafe.com
 .smartlify.com
 .smartlook.com
 .smartnews-ads.com
@@ -94099,6 +94113,7 @@
 .specialscissors.com
 .specialstat.com
 .specialtypin.com
+.specialyeti.com
 .speciesjewelry.com
 .specola.coertini.com
 .spectacularstamp.com
@@ -113861,6 +113876,7 @@
 .svc.pharmamarket.fr
 .svc.pharmamarket.nl
 .svc.potiongang.fr
+.svc.trueprofit.io
 .svc7.santejoias.com.br
 .svclu.fitnus.com
 .svd.institutopedroruiz.com.br
@@ -124172,7 +124188,6 @@
 .truehits1.gits.net.th
 .truehits3.gits.net.th
 .truejasmine.com
-.trueprofit.io
 .trueroas.io
 .truescuba.com
 .trueselfkeys.com
@@ -127426,6 +127441,7 @@
 .visits.iloveuobgold.com
 .visits.lt
 .visitstreamer.com
+.visitthefix.com
 .visor.sberbank.ru
 .visor.sbrf.ru
 .vistacool.net
