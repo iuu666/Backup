@@ -11544,6 +11544,7 @@
 .bin.richmanssport.com
 .binarycrest.com
 .binarykite.com
+.binaryshine.com
 .binqn.personalcreations.com
 .binspiredtees.com
 .bio.poodlewohl.com
@@ -12841,6 +12842,7 @@
 .cambam.wilsondiamonds.com
 .camel.gastro-plan.app
 .camel.warvik.no
+.camelean.com
 .camelsfestival.com
 .camelspark.com
 .camp.camping.se
@@ -15059,6 +15061,7 @@
 .cluster-piwik.locaweb.com.br
 .cluster.criare.realizaambientes.com.br
 .cluster.gralhaimoveis.com.br
+.clustershy.com
 .clustrmaps.com
 .clutchcourses.com
 .clvawo.lapinkids.com
@@ -25996,6 +25999,7 @@
 .discovery-script.newspic.kr
 .discovery.newspic.kr
 .discreetfield.com
+.discreetmath.com
 .discreetquarter.com
 .discusfishinfo.com
 .dismas.novusordowatch.org
@@ -30624,6 +30628,7 @@
 .fahmta.xcweather.co.uk
 .faibl.org
 .fail.adr.ec
+.faileveryday.com
 .fairanalytics.de
 .fairfaxmedia.sharedcount.com
 .fairfeeling.com
@@ -31602,6 +31607,7 @@
 .flashtexting.com
 .flask.us.nextdoor.com
 .flatpebble.com
+.flauntsocial.com
 .flavg.drinkfreespirits.com
 .flavorlytics.7flavor.com
 .flcirh.kuvings.jp
@@ -33224,6 +33230,7 @@
 .gdvup.altrroot.com
 .gear.clevany.com
 .gearbubbles.com
+.gearhero.net
 .gebav.urbanbarn.com
 .gebjrr.ironstudios.com.br
 .gecfnc.foresight.jp
@@ -42075,6 +42082,7 @@
 .hotpotato.karmawellnesskitchen.com
 .hotrank.com.tw
 .houseahoy.com
+.houseinto.com
 .housewheels.com
 .houston-content.cresa.com
 .houston.advgo.net
@@ -57249,6 +57257,7 @@
 .mango.trade-meister.com
 .mango.tripmap.lt
 .mango.vitameenat.com
+.mangopinion.com
 .manilazoo.com
 .maniteka.com
 .manrm.greencompassglobal.com
@@ -72948,6 +72957,7 @@
 .poisedpig.com
 .poisonoussnakes.com
 .pok.alldent-karriere.de
+.poketrials.com
 .pokrc.hotelcollection.ca
 .pol3.cheque-domicile.fr
 .polaranalytics.com
@@ -75348,6 +75358,7 @@
 .recipediner.com
 .recipepile.net
 .recipepin.com
+.recklesscoffee.com
 .recml.simplynootropics.com
 .reco.target2sell.com
 .reconditeprison.com
@@ -77111,6 +77122,7 @@
 .rzyucr.triphunters.co.uk
 .s-adobe.wacoal.jp
 .s-adobeanalytics.vice.com
+.s-cdn.anthropic.com
 .s-data-home360.home360.lt
 .s-ia.informatoreagrario.it
 .s-omniture.yell.com
@@ -88342,6 +88354,7 @@
 .smartocto.com
 .smartracker.net
 .smarttag.rubiconproject.com
+.smashingants.com
 .smashquartz.com
 .smashshoe.com
 .smashsurprise.com
@@ -112991,6 +113004,7 @@
 .stockingsneeze.com
 .stocks-analytics-events.apple.com
 .stocks-analytics-events.news.apple-dns.net
+.stockspairs.com
 .stocktheme.com
 .stoen.solacebands.com
 .stolik.sztuczka.com
